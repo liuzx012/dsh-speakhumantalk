@@ -46,11 +46,11 @@
   "bugs": {
     "url": "https://github.com/liuzx012/dsh-speakhumantalk/issues"
   },
-  "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.1"
-  },
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
   },
   "dsh": {
     "bundle": {
